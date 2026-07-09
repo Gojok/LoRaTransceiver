@@ -1,0 +1,6 @@
+*
+!*/
+
+!*.ioc
+!.gitignore
+/Debug/
